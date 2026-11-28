@@ -1,0 +1,76 @@
+{
+  "name": "dsh-workspace-groups",
+  "version": "0.1.0",
+  "description": "Named groups for workspaces in the DeepSeek Harness sidebar: group, rename and reorder sessions by project. Grouping only, no statistics or extra panels.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "maxisoft-git",
+    "url": "https://github.com/maxisoft-git"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maxisoft-git/dsh-workspace-groups.git"
+  },
+  "homepage": "https://github.com/maxisoft-git/dsh-workspace-groups#readme",
+  "bugs": {
+    "url": "https://github.com/maxisoft-git/dsh-workspace-groups/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "cordis",
+    "workspace",
+    "groups",
+    "sidebar",
+    "organize"
+  ],
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "files": [
+    "src",
+    "lib",
+    "scripts",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "assets",
+    "README*.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "SECURITY-AUDIT.md"
+  ],
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify-bundle.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

@@ -1,0 +1,10 @@
+# dsh-workspace-groups bundle patch.
+#
+# One row, inserted over the base layer: the Host half (exports ".") serves
+# /api/workspace-groups and stores group membership in ~/.dsh, and the
+# dsh.client declaration in package.json makes the browser half (exports
+# "./client", served at /plugins/dsh-workspace-groups/client.js) load in the
+# Web GUI, where it registers the grouped workspace browser.
+- insert:
+    - id: workspace-groups
+      name: 'dsh-workspace-groups'
