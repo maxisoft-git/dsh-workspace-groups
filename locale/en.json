@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Workspace groups",
-    "description": "Named, collapsible groups in the sidebar: put workspaces into groups and keep everything else as it was. Grouping only — no statistics, no cost, no extra panels."
+    "description": "Named, collapsible groups in the sidebar: put workspaces into groups and keep everything else as it was. No usage statistics, no cost, no extra panels."
   }
 }

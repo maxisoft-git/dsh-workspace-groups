@@ -1,7 +1,7 @@
 {
   "name": "dsh-workspace-groups",
   "version": "0.1.0",
-  "description": "Named groups for workspaces in the DeepSeek Harness sidebar: group, rename and reorder sessions by project. Grouping only, no statistics or extra panels.",
+  "description": "Named groups for workspaces in the DeepSeek Harness sidebar: put workspaces into groups and organize their chats by project. No usage statistics, no extra panels.",
   "type": "module",
   "license": "MIT",
   "author": {
